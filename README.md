@@ -1,16 +1,20 @@
-## Hi there 👋
+# Merhaba, Ben Beyza Özdemir! 👋
 
-<!--
-**Beyaz281/Beyaz281** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Bilgisayar Mühendisliği Öğrencisi & Technical Artist Adayı
 
-Here are some ideas to get you started:
+Bilgisayar mühendisliğinin algoritmik gücü ile 3D sanatın görsel dünyasını birleştiriyorum. Blender API, Python scripting ve prosedürel üretim sistemleri üzerine odaklanıyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Teknik Yetkinlikler
+
+- **Programlama:** Python (Blender bpy), C++, SQL
+- **3D & Animasyon:** Blender (Modelleme, Rigging, Scripting)
+- **AI & Data:** RAG (Retrieval-Augmented Generation), NLP, Vektör Veritabanları
+- **Araçlar:** Git, Docker
+
+- ## 🎨 Portfolyo & İletişim
+
+- 🖼️ **ArtStation:** [artstation.com/beyzaozdemir](https://www.artstation.com/beyzastudio) (Görsel çalışmalarımı buradan inceleyebilirsiniz)
+- 💼 **LinkedIn:** [linkedin.com/in/beyzaozdemir](www.linkedin.com/in/beyza-özdemir-7aa303231)
+- 📧 **E-posta:** byz1707@gmail.com
