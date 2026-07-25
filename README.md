@@ -1,4 +1,4 @@
-# Merhaba, Ben Beyza Özdemir! 👋
+# Merhaba, Ben Beyza Özdemir! 
 
 ### 🎓 Bilgisayar Mühendisliği Öğrencisi & Technical Artist Adayı
 
@@ -8,10 +8,10 @@ Bilgisayar mühendisliğinin algoritmik gücü ile 3D sanatın görsel dünyası
 
 ## 🛠️ Teknik Yetkinlikler
 
-- **Programlama:** Python (Blender bpy), C++, SQL
+- **Programlama:** Python, SQL, MySQL, C (Orta Seviye), Java, C# (Başlangıç)
 - **3D & Animasyon:** Blender (Modelleme, Rigging, Scripting)
-- **AI & Data:** RAG (Retrieval-Augmented Generation), NLP, Vektör Veritabanları
-- **Araçlar:** Git, Docker
+- **Yapay zeka ve veri:** RAG Mimarisi, LLM (Llama), NLP, Embedding Sistemleri, Semantic Search, LangChain, PyTorch, OpenCV, SQLite
+- **Araçlar:** Git, Docker,CMake, CUDA, cuDNN
 
 - ## Portfolyo & İletişim
 
