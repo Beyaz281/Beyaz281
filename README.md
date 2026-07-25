@@ -2,7 +2,7 @@
 
 ### 🎓 Bilgisayar Mühendisliği Öğrencisi & Technical Artist Adayı
 
-Bilgisayar mühendisliğinin algoritmik gücü ile 3D sanatın görsel dünyasını birleştiriyorum. Blender API, Python scripting ve prosedürel üretim sistemleri üzerine odaklanıyorum.
+Bilgisayar mühendisliğinin analitik gücünü Yapay Zeka (AI) ve 3D grafik dünyasıyla birleştiren bir geliştiriciyim. TÜBİTAK onaylı projelerle RAG mimarisi, NLP ve Vektör Veritabanları üzerinde veri odaklı sistemler geliştirirken; Docker, FastAPI ve Blender API (bpy) kullanarak 3D üretim süreçlerini otomatize eden asenkron mikroservis köprüleri inşa ediyorum. Veri bilimi, yapay zeka mühendisliği veya 3D pipeline otomasyonu alanlarında değer üretmeyi hedefliyorum.
 
 ---
 
