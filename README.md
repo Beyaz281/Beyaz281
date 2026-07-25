@@ -13,8 +13,7 @@ Bilgisayar mühendisliğinin algoritmik gücü ile 3D sanatın görsel dünyası
 - **AI & Data:** RAG (Retrieval-Augmented Generation), NLP, Vektör Veritabanları
 - **Araçlar:** Git, Docker
 
-- ## 🎨 Portfolyo & İletişim
+- ## Portfolyo & İletişim
 
-- 🖼️ **ArtStation:** [artstation.com/beyzaozdemir](https://www.artstation.com/beyzastudio) (Görsel çalışmalarımı buradan inceleyebilirsiniz)
 - 💼 **LinkedIn:** [linkedin.com/in/beyzaozdemir](www.linkedin.com/in/beyza-özdemir-7aa303231)
 - 📧 **E-posta:** byz1707@gmail.com
