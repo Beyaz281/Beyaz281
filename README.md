@@ -9,7 +9,7 @@ Bilgisayar mühendisliğinin analitik gücünü Yapay Zeka (AI) ve 3D grafik dü
 ## 🛠️ Teknik Yetkinlikler
 
 - **Programlama:** Python, SQL, MySQL, C (Orta Seviye), Java, C# (Başlangıç)
-- **3D & Animasyon:** Blender (Modelleme, Rigging, Scripting)
+- **3D & Animasyon:** Blender (Modelleme, Rigging, Scripting),Blender Python API (bpy), Custom Tool & Add-on Development, Asset Browser Management.
 - **Yapay zeka ve veri:** RAG Mimarisi, LLM (Llama), NLP, Embedding Sistemleri, Semantic Search, LangChain, PyTorch, OpenCV, SQLite
 - **Araçlar:** Git, Docker,CMake, CUDA, cuDNN
 
