@@ -1,19 +1,30 @@
-# Merhaba, Ben Beyza Özdemir! 
+# Hi, I'm Beyza Özdemir! 👋
 
-### 🎓 Bilgisayar Mühendisliği Öğrencisi & Technical Artist Adayı
+### 🎓 Computer Engineering Student & Aspiring Technical Artist / Pipeline Developer
 
-Bilgisayar mühendisliğinin analitik gücünü Yapay Zeka (AI) ve 3D grafik dünyasıyla birleştiren bir geliştiriciyim. TÜBİTAK onaylı projelerle RAG mimarisi, NLP ve Vektör Veritabanları üzerinde veri odaklı sistemler geliştirirken; Docker, FastAPI ve Blender API (bpy) kullanarak 3D üretim süreçlerini otomatize eden asenkron mikroservis köprüleri inşa ediyorum. Veri bilimi, yapay zeka mühendisliği veya 3D pipeline otomasyonu alanlarında değer üretmeyi hedefliyorum.
+I bridge the analytical power of computer engineering with the world of Artificial Intelligence (AI) and 3D computer graphics. While architecting data-driven systems leveraging RAG (Retrieval-Augmented Generation), NLP, and Vector Databases in research projects, I also build dockerized, asynchronous microservice bridges using FastAPI and Blender's Python API (`bpy`) to fully automate 3D production pipelines. 
+
+I am highly driven to deliver enterprise-grade value in production automation, AI engineering, and next-gen VFX/Animation pipelines.
 
 ---
 
-## 🛠️ Teknik Yetkinlikler
+## 🛠️ Technical Skills
 
-- **Programlama:** Python, SQL, MySQL, C (Orta Seviye), Java, C# (Başlangıç)
-- **3D & Animasyon:** Blender (Modelleme, Rigging, Scripting),Blender Python API (bpy), Custom Tool & Add-on Development, Asset Browser Management.
-- **Yapay zeka ve veri:** RAG Mimarisi, LLM (Llama), NLP, Embedding Sistemleri, Semantic Search, LangChain, PyTorch, OpenCV, SQLite
-- **Araçlar:** Git, Docker,CMake, CUDA, cuDNN
+*   **Core Programming:** Python, SQL, MySQL, C (Intermediate), Java, C# (Beginner)
+*   **3D & Pipeline Engineering:** Blender Ecosystem (Modeling, Rigging, Scripting), Blender Python API (`bpy`), Custom Tool & Add-on Development, Dynamic Asset Management, Scene Graph Automation.
+*   **AI & Data Engineering:** RAG (Retrieval-Augmented Generation) Architecture, LLM Orchestration (Llama), NLP, Embedding Systems, Semantic Search, LangChain, PyTorch, OpenCV, SQLite.
+*   **DevOps & Infrastructure:** Docker, Docker Compose, Git, CMake, CUDA, cuDNN.
 
-- ## Portfolyo & İletişim
+---
 
-- 💼 **LinkedIn:** [linkedin.com/in/beyzaozdemir](www.linkedin.com/in/beyza-özdemir-7aa303231)
-- 📧 **E-posta:** byz1707@gmail.com
+## 🚀 Featured Production Project
+
+### [Blender AI Asset Placement Pipeline (v7.0)](https://github.com/Beyaz281)
+A fully containerized backend infrastructure powered by high-performance **FastAPI** layers running inside isolated **Docker** containers. It integrates **Llama-3.3-70B** and **ChromaDB** for real-time semantic asset search, using a non-blocking client via `bpy.app.timers` and a universal geometry engine for absolute collision-free 3D layout generation.
+
+---
+
+## 💼 Connect With Me
+
+*   **LinkedIn:** [linkedin.com/in/beyzaozdemir](https://www.linkedin.com/in/beyza-özdemir-7aa303231)
+*   **Email:** byz1707@gmail.com
